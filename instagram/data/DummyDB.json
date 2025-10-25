@@ -1,0 +1,152 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "username": "nature_lover",
+      "profilePic": "data/assets/img1.jpg",
+      "imageUrl": "data/assets/post1.jpeg",
+      "caption": "Exploring the beauty of the mountains 🏞️",
+      "likes": 320,
+      "comments": [
+        {
+          "username": "john_doe",
+          "text": "Stunning view!"
+        },
+        {
+          "username": "travelbug",
+          "text": "Where is this?"
+        }
+      ],
+      "timestamp": "2025-08-01T10:15:00Z"
+    },
+    {
+      "id": "2",
+      "username": "techie_guy",
+      "profilePic": "data/assets/img2.jpg",
+      "imageUrl": "data/assets/post2.jpeg",
+      "caption": "Building the next big thing 💻🚀",
+      "likes": 180,
+      "comments": [
+        {
+          "username": "codequeen",
+          "text": "Can't wait to see it!"
+        }
+      ],
+      "timestamp": "2025-08-01T09:00:00Z"
+    },
+    {
+      "id": "3",
+      "username": "foodie_gram",
+      "profilePic": "data/assets/img3.jpg",
+      "imageUrl": "data/assets/post3.jpeg",
+      "caption": "Sunday brunch never looked so good! 🥞🍓",
+      "likes": 450,
+      "comments": [
+        {
+          "username": "yumlover",
+          "text": "Now I’m hungry!"
+        },
+        {
+          "username": "chef_raj",
+          "text": "Beautiful plating!"
+        }
+      ],
+      "timestamp": "2025-08-01T08:30:00Z"
+    },
+    {
+      "id": "4",
+      "username": "fitness_journey",
+      "profilePic": "data/assets/img4.jpg",
+      "imageUrl": "data/assets/post4.webp",
+      "caption": "Tell the Power of PhotoGraphic 💪",
+      "likes": 260,
+      "comments": [
+        {
+          "username": "runnergirl",
+          "text": "Motivated! 🔥"
+        }
+      ],
+      "timestamp": "2025-08-01T07:45:00Z"
+    }
+  ],
+  "suggestions": [
+    {
+      "id": "101",
+      "username": "nature_lover",
+      "profilePic": "data/assets/img1.jpg"
+    },
+    {
+      "id": "102",
+      "username": "techie_guy",
+      "profilePic": "data/assets/img3.jpg"
+    },
+    {
+      "id": "103",
+      "username": "foodie_gram",
+      "profilePic": "data/assets/img2.jpg"
+    },
+    {
+      "id": "104",
+      "username": "fire_grow",
+      "profilePic": "data/assets/img4.jpg"
+    },
+    {
+      "id": "105",
+      "username": "die_game",
+      "profilePic": "data/assets/img2.jpg"
+    }
+  ],
+  "profile": {
+    "id": "101",
+    "username": "Dream_For_Gaming",
+    "profilePic": "data/assets/img3.jpg"
+  },
+  "story": [
+    {
+      "id": "1",
+      "username": "nature_lover",
+      "profilePic": "/data/assets/img1.jpg",
+      "image": "/data/assets/s1.jpg"
+    },
+    {
+      "id": "2",
+      "username": "techie_guy",
+      "profilePic": "/data/assets/img2.jpg",
+      "image": "/data/assets/s2.jpg"
+    },
+    {
+      "id": "3",
+      "username": "foodie_gram",
+      "profilePic": "/data/assets/img3.jpg",
+      "image": "/data/assets/s3.jpg"
+    },
+    {
+      "id": "4",
+      "username": "fitness_journey",
+      "profilePic": "/data/assets/img4.jpg",
+      "image": "/data/assets/s4.jpg"
+    }
+  ],
+  "follows": [
+    {
+      "id": "3",
+      "username": "foodie_gram",
+      "profilePic": "data/assets/img3.jpg"
+    },
+    {
+      "id": "104",
+      "username": "fire_grow",
+      "profilePic": "data/assets/img4.jpg"
+    },
+    {
+      "id": "102",
+      "username": "techie_guy",
+      "profilePic": "data/assets/img3.jpg"
+    },
+    {
+      "id": "101",
+      "username": "nature_lover",
+      "profilePic": "data/assets/img1.jpg"
+    }
+  ]
+}

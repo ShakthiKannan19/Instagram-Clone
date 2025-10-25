@@ -1,0 +1,30 @@
+.story{
+    height: 70px;
+    padding: 10px;
+}
+.dp{
+    height: 25px;
+    margin-right: 5px;
+}
+.imgg{
+    width: 300px;
+}
+.gradient-border{
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #ff00ff, #ff6600,#ffcc00);
+}
+.dp-story{
+    width: 40px;
+}
+.stt{
+    font-size: 12px;
+}
+.st{
+    width: 300px;
+    padding: 10px;
+}
